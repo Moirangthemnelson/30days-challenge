@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pseudo element</title>
+    <style>
+      a {
+        color: rgb(114, 114, 199);
+      }
+      a:hover {
+        color: red;
+      }
+      a:visited {
+        color: purple;
+      }
+      button:active {
+        background-color: green;
+        color: rgb(240, 234, 234);
+      }
+      input:focus {
+        border: 2px solid blue;
+      }
+      ul li:first-child {
+        font-weight: bold;
+      }
+      ul li:nth-child(3) {
+        color: orange;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Pseudo class demo</h1>
+    <a href="#">Hover over this link</a>
+    <br />
+    <br />
+    <button>Click Me!</button>
+    <br />
+    <br />
+    <input type="text" placeholder="Focus on me" />
+    <br />
+    <br />
+    <ul>
+      <li>Apple</li>
+      <li>Banna</li>
+      <li>Cherry</li>
+      <li>sugar</li>
+    </ul>
+  </body>
+</html>

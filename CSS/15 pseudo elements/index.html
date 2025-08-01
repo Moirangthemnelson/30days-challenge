@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>pseudo</title>
+    <style>
+      p::first-line {
+        color: blue;
+        font-weight: bold;
+      }
+      p::first-letter {
+        font-size: 200%;
+        color: red;
+      }
+      h1::before {
+        content: "Hii,";
+        color: gold;
+      }
+      h1::after {
+        content: "! to my Website...";
+        color: green;
+      }
+      p::selection {
+        background-color: yellow;
+        color: black;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Welcome!</h1>
+    <p>
+      This is a demonstration of pseudo element.Try selecting or look at how the
+      first letter and line or styled
+    </p>
+  </body>
+</html>

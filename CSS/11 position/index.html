@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Position</title>
+    <style>
+      .static-box {
+        position: static;
+        background-color: #ffccbc;
+        padding: 10px;
+        margin-bottom: 10px;
+      }
+      .relative-box {
+        position: relative;
+        top: 26px;
+        left: 30px;
+        background-color: #ffe082;
+        padding: 10px;
+        margin-bottom: 10px;
+      }
+      .absolute-container {
+        position: relative;
+        height: 20px;
+        width: 300px;
+        background-color: #e1bee7;
+        padding: 10px;
+      }
+      .absolute-box {
+        position: absolute;
+        top: 300px;
+        left: 20px;
+        background-color: #e5e1a5;
+        padding: 10px;
+      }
+      .fixed-box {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background-color: #81d4fa;
+        padding: 10px;
+      }
+      .sticky-box {
+        position: sticky;
+        top: 0;
+        background-color: #ac1c51;
+        padding: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Position Example</h1>
+    <div class="static-box">Static position(default)</div>
+    <div class="relative-box">Relative position (offset from normal)</div>
+    <div class="absolute-container">
+      <div class="absolute-box">Absolutely positioned (inside relative)</div>
+      </div>
+      <div class="sticky-box">Sticky position (sticks on scroll)</div>
+      <p>Scroll down to see fixed position box....</p>
+
+      <div style="height: 1000px;"></div>
+    
+
+      <div class="fixed-box">Fixed Box (buttom right)</div>
+    </div>
+  </body>
+</html>

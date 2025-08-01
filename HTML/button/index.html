@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title><button></title>
+
+    <style>
+      button {
+        padding: 10px 20px;
+        background-color: rgb(27, 228, 27);
+        border: none;
+        border-radius: 5px;
+        font-size: 20px;
+      }
+      .danger {
+        background-color: red;
+        position: absolute;
+        left: 200px;
+      }
+      .disabled-btn {
+        background-color: grey;
+        cursor: not-allowed;
+      }
+      button:hover {
+        color: blueviolet;
+        background-color: rgb(142, 66, 66);
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Html button</h1>
+
+    <button>Click ME!</button>
+    <br />
+    <br />
+    <button class="danger">DANGER</button>
+    <br />
+    <br />
+    <button class="disabled-btn">Disabled</button>
+  </body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Table</title>
+    <style>
+      th,
+      td {
+        border: 1px solid black;
+        padding: 8px 12px;
+        text-align: center;
+      }
+      th {
+        background-color: aqua;
+      }
+
+      tfoot {
+        text-shadow: greenyellow 1px 1px 2px;
+        font-size: normal;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <h3>>Student score</h3>
+    <table>
+      <thead>
+        <th>Roll no.</th>
+        <th>Name</th>
+        <th>Subject</th>
+        <th>Mark</th>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>Thoiba</td>
+          <td>Maths</td>
+          <td>90</td>
+        </tr>
+
+        <tr>
+          <td>2</td>
+          <td>Laalan</td>
+          <td>maths</td>
+          <td>80</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>Tomba</td>
+          <td>maths</td>
+          <td>70</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="2">Total students:3</td>
+        </tr>
+      </tfoot>
+    </table>
+  </body>
+</html>

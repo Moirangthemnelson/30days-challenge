@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pagination</title>
+    <style>
+      .pagination {
+        display: flex;
+        justify-content: center;
+        list-style: none;
+        padding: 0;
+      }
+      .pagination li {
+        margin: 0 5px;
+      }
+      .pagination a {
+        display: block;
+        padding: 3px 12px;
+        text-decoration: none;
+        background-color: #f1f1f1;
+        color: #333;
+        border-radius: 4px;
+        transition: 0.3s;
+      }
+      .pagination a:hover {
+        background-color: #0076ff;
+        color: white;
+      }
+      .pagination .active a {
+        background-color: #333;
+        color: #fbf4f4;
+        pointer-events: none;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Pagination Example</h1>
+    <ul class="pagination">
+      <li><a href="#"><<</a></li>
+      <li class="active"><a href="">1</a></li>
+      <li><a href="">2</a></li>
+      <li><a href="">3</a></li>
+      <li><a href="">>></a></li>
+    </ul>
+  </body>
+</html>

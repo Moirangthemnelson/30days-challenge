@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>shadow</title>
+    <style>
+      .text-effect {
+        font-size: 30px;
+        color: teal;
+        text-shadow: 2px 2px 5px grey;
+        font-weight: bold;
+      }
+      .box-shadow {
+        width: 300px;
+        margin: 20px;
+        padding: 20px;
+        font-size: 30px;
+        color: rgb(62, 10, 10);
+        font-weight: bold;
+        background-color: lightblue;
+        box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.5);
+      }
+      .insert-box {
+        background-color: white;
+        box-shadow: inset 6px 6px 10px #d6c1c1;
+        padding: 20px;
+        width: 300px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="text-effect">Shadow Text</div>
+    <div class="box-shadow">This is box has normal shadow.</div>
+    <div class="insert-box">This one has an insert shadow(inside the box)</div>
+  </body>
+</html>

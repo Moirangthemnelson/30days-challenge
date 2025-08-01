@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>form</title>
+    <style>
+        h1 {
+            
+            left: 50%;
+            color: blue;
+        }
+        form {
+            width: 500px;
+        }
+         label {
+            display: block;
+            margin-top: 10px;
+         font-size: 18px;   
+            
+         }
+         
+            
+         
+
+         input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+         }
+
+         button {
+            margin-top: 10px;
+            padding: 10px 15px;
+            background-color: blue;
+            color: white;
+            border-radius: none;
+            
+            width: 100%;
+         }
+
+         button:hover {
+            background-color: pink;
+         }
+
+         
+    </style>
+  </head>
+  <body>
+    <h1 >Registration</h1>
+
+    <form>
+      <label for="name">Name:</label>
+      <input type="text" name="" id="name" required />
+      <br />
+      <br />
+      <label for="email">Email:</label>
+      <input type="email" id="email" required />
+      <br />
+      <br />
+      <label for="password">Password</label>
+      <input type="password" id="password" required />
+      <br />
+      <br />
+      <label for="">gender</label>
+      <input type="radio" name="gender" value="male" />Male
+      <input type="radio" name="female" value="female" />Female
+      <br />
+      <br />
+      <label for="">Hobbies:</label>
+      <input type="checkbox" value="reading" />Reading
+      <input type="checkbox" value="travelling" />travelling
+      <input type="checkbox" value="gaming" />Gaming
+      <input type="checkbox" value="coding" />Coding
+      <br />
+      <br />
+
+      <label for="city">City</label>
+      <select name="" id="city">
+        <option value="">--select--
+            <option value="delhi">Delhi</option>
+            <option value="mumbai">Mumbai</option>
+            <option value="banglore">Banglore</option>
+        </option>
+      </select>
+      <br>
+      <br>
+       <label for="messagge">Message</label>
+       <textarea name="" id="message" rows="4
+       "></textarea>
+       <br>
+       <br>
+       <button type="submit">Register</button>
+    </form>
+  </body>
+</html>
